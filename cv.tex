@@ -2,41 +2,47 @@
 \usepackage[scale=.85]{geometry}
 \usepackage{lmodern}
 
-\definecolor{color0}{HTML}{000000}
-\definecolor{color1}{HTML}{8888CC}
-\definecolor{color2}{HTML}{BB6588}
+\definecolor{color0}{HTML}{24283B}
+\definecolor{color1}{HTML}{8C4351}
+\definecolor{color2}{HTML}{2959AA}
+
 \moderncvstyle{casual}
-\setlength{\hintscolumnwidth}{3.5cm}
+\colorlet{hintstylecolor}{color1}
+\setlength{\hintscolumnwidth}{3.7cm}
 
 \renewcommand{\listitemsymbol}{}
 
 \name{Yu}{SHEN}
-\extrainfo{Yu SHEN $\cdot$ Curriculum Vitae}
+\extrainfo{Yu SHEN \emph{|} Curriculum Vitae}
 
 \begin{document}
 
 \makecvfoot
 
-\begin{tabular}{l r}
-    \begin{minipage}{.45\textwidth}
-        \fontsize{58}{58}\selectfont Yu SHEN
+\noindent
+\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \begin{minipage}{.40\textwidth}
+        \fontsize{56}{56}\selectfont Yu SHEN
     \end{minipage} &
-    \begin{minipage}{.55\textwidth}
+    \begin{minipage}{.58\textwidth}
         \begin{flushright}
-            \normalsize \color{color1} \vspace{.3in}
-            \href{mailto:shenyu.tcv@gmail.com}{\faEnvelope~shenyu.tcv@gmail.com}
-            \\
-            \faMapMarker~PQ749, Mong Man Wai Building, PolyU, HK SAR\\
-            \href{https://github.com/InfiniteSynthesis}{\faGithub}~
-            \href{https://www.linkedin.com/in/shenyutcv/}{\faLinkedin}~
-            \href{https://shenyu-official.icu}{{\faCoffee} shenyu-official.icu}
-            \\
-            \color{color2} Last update: \today
+            \normalsize \color{color1}
+            \href{mailto:yu-comp.shen@polyu.edu.hk}{yu-comp.shen@polyu.edu.hk}
+            {\color{color2}|}
+            \href{https://shenyu-official.icu}{shenyu-official.icu} \\
+            {\color{color2}PQ749, Hong Kong Polytechnic University\\
+            11 Yuk Choi Road, Hung Hom, Hong Kong SAR} \\
+            \href{https://dblp.org/pid/48/4462-2.html}{DBLP}
+            {\color{color2}|}
+            \href{https://orcid.org/0000-0002-4316-8116}{ORCID}
+            {\color{color2}|}
+            \href{https://github.com/InfiniteSynthesis}{GitHub}
+            {\color{color2}|}
+            \href{https://www.linkedin.com/in/shenyutcv/}{LinkedIn} \\
+            {\color{color2}\small\itshape Last update: \today}
         \end{flushright}
     \end{minipage}
-\end{tabular}
-
-\vspace{-.1in}
+\end{tabular*}
 
 \input{content/interest}
 \input{content/appointments}
@@ -46,8 +52,6 @@
 \input{content/teaching}
 \input{content/talks}
 \input{content/experiences}
-\input{content/software}
-\input{content/skills}
 \input{content/references0}
 
 \end{document}

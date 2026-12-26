@@ -1,7 +1,7 @@
 content/references.tex
+build/
 
 **/.DS_Store
-content/references.tex
 
 ## Core latex/pdflatex auxiliary files:
 *.aux
